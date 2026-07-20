@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horror Nasi Padang - Developer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+body{
+    background:linear-gradient(180deg,#101010,#1d1d1d,#0d0d0d);
+    color:white;
+    overflow-x:hidden;
+}
+header{
+    text-align:center;
+    padding:50px 20px;
+    background:#171717;
+    box-shadow:0 0 20px red;
+}
+header h1{
+    color:#ff3b3b;
+    font-size:40px;
+}
+header p{
+    margin-top:10px;
+    color:#ddd;
+}
+section{
+    max-width:900px;
+    margin:auto;
+    padding:35px;
+}
+.card{
+    background:#1b1b1b;
+    border:1px solid #ff2f2f;
+    border-radius:15px;
+    padding:20px;
+    margin:20px 0;
+    transition:.3s;
+}
+.card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px red;
+}
+h2{
+    color:#ff5555;
+    margin-bottom:10px;
+}
+ul{
+    padding-left:20px;
+}
+.release{
+    text-align:center;
+    background:#202020;
+    padding:25px;
+    border-radius:15px;
+    margin-top:25px;
+}
+footer{
+    margin-top:40px;
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:#aaa;
+}
+.typing{
+    color:#00ff88;
+    font-weight:bold;
+    font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🍛 HORROR NASI PADANG 👻</h1>
+<p>Game Horror Bernuansa Indonesia</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>📖 Perkenalan</h2>
+<p>
+Halo semuanya! Kami adalah tim kecil yang sedang membuat game
+<b>Horror Nasi Padang</b>, sebuah game horror dengan nuansa khas Indonesia.
+Karena kami masih pemula, proses pembuatannya membutuhkan waktu yang cukup lama.
+Semoga kalian dapat mendukung proyek ini sampai selesai.
+</p>
+</div>
+
+<div class="card">
+<h2>👥 Tim Developer</h2>
+<ul>
+<li><b>Ahda</b> — Illustration</li>
+<li><b>Azel</b> — Developer 1</li>
+<li><b>Afif</b> — Developer 2</li>
+</ul>
+</div>
+
+<div class="release">
+<h2>📅 Jadwal</h2>
+<p><b>Perkiraan Uji Coba:</b> Februari 2027</p>
+<p><b>Perkiraan Rilis:</b> 15 Agustus 2027</p>
+<br>
+<p>
+Wajar jika prosesnya cukup lama karena kami masih belajar dan terus
+mengembangkan kemampuan. Terima kasih atas dukungan kalian.
+</p>
+</div>
+
+<div class="card">
+<h2>💬 Pesan dari Azel (Dev 1)</h2>
+<p class="typing" id="typing"></p>
+</div>
+
+</section>
+
+<footer>
+❤️ Ditunggu realisasinya yaaaaa ❤️
+</footer>
+
+<script>
+const text = "Terima kasih sudah mendukung proyek Horror Nasi Padang. Kami memang masih pemula, tetapi kami akan berusaha memberikan hasil terbaik. Mohon doa dan dukungannya! - Azel (Dev 1)";
+let i = 0;
+
+function ketik(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(ketik,40);
+    }
+}
+ketik();
+</script>
+
+</body>
+</html>
